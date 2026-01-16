@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <title>Score Board</title>
+    </head>
+    <body>
+        <div>
+            <div>
+                <h3>HOME</h3>
+                <div>
+                    <span id="home-score">0</span>
+                    <div>
+                    <button class="btn" onclick = "addOneHome()">+1</button>
+                    <button class="btn" onclick ="addTwoHome()">+2</button>
+                    <button class="btn" onclick = "addThreeHome()">+3</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                <div>
+                    <span id="guest-score">0</span>
+                    <div>
+                    <button class="btn" onclick = "addOneGuest()">+1</button>
+                    <button class="btn" onclick = "addTwoGuest()">+2</button>
+                    <button class="btn" onclick ="addThreeGuest()">+3</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="index.js"></script>
+</html>
